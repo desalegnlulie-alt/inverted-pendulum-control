@@ -35,8 +35,6 @@ Based on unit step responses, the controllers were evaluated for rising time, se
 5. Click the **Run** button in Simulink.
 6. Open the Scope blocks to view the real-time stabilization of the Pendulum Angle ($\alpha$) and Hub Angle ($\theta$).
 
-## 📸 System Block Diagrams & Results
-*(Drag and drop your Simulink Block Diagram and LQR Step Response graphs here!)*
 
 ## 👥 Done By
 **Addis Ababa Science and Technology University (AASTU)**  
